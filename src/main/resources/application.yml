@@ -1,0 +1,13 @@
+#spring:
+#  mail:
+#    host: smtp.gmail.com
+#    port: 587
+#    username: sharma.dhruv.india@gmail.com
+#    password: ccpz ybxt ahim uojt
+#    properties:
+#      mail:
+#        smtp:
+#          auth: true
+#          starttls:
+#            enable: true
+
